@@ -5,3 +5,5 @@ New real times data comes in
 
 I am learning Git.
 Here comes the new data and modifying it from the bugfix1 branch.
+
+I am adding data from the main branch for the rebase tutorial.
