@@ -1,2 +1,7 @@
 I am ingesting the real-time data which is from IOT devices.
 New real times data comes in
+I am ingesting the real-time data.
+New real times data comes in
+
+I am learning Git.
+Here comes the new data and modifying it from the bugfix1 branch.
